@@ -8,7 +8,7 @@ KEYFRAME_FOLDER = os.path.join(PROCESSED_FOLDER, "keyframes")
 BEST_FRAMES_FOLDER = os.path.join(PROCESSED_FOLDER, "best_frames")
 REEL_FOLDER = os.path.join(PROCESSED_FOLDER, "reels")   # ✅ ADD THIS
 
-FFMPEG_PATH = r"C:\Users\Asus\Downloads\ffmpeg-8.0.1-essentials_build\bin\ffmpeg.exe"
+FFMPEG_PATH = os.getenv("FFMPEG_PATH", "ffmpeg")
 
 # Create folders automatically
 os.makedirs(UPLOAD_FOLDER, exist_ok=True)

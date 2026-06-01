@@ -1,0 +1,11 @@
+Flask
+opencv-python-headless
+numpy
+moviepy
+librosa
+pandas
+scikit-learn
+Werkzeug
+imageio
+imageio-ffmpeg
+gunicorn
