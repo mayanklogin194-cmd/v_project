@@ -1,7 +1,6 @@
 import os
 import librosa
-from moviepy.video.io.VideoFileClip import VideoFileClip
-from moviepy.video.compositing.concatenate import concatenate_videoclips
+from moviepy.editor import VideoFileClip, concatenate_videoclips
 from config import PROCESSED_FOLDER
 
 SILENCE_THRESHOLD = 0.02  # Slightly higher to be safe

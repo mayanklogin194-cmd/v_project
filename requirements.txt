@@ -1,7 +1,7 @@
 Flask
-opencv-python-headless
+opencv-contrib-python-headless
 numpy
-moviepy
+moviepy==1.0.3
 librosa
 pandas
 scikit-learn
